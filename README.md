@@ -99,8 +99,12 @@ npm run test:data
 
 `vite.config.js` uses `base: './'` so the built app works at the repository subpath on GitHub Pages.
 
-GitHub Actions (`.github/workflows/deploy-pages.yml`) builds `dist/` on every push to `main` and deploys it to:
+GitHub Actions (`.github/workflows/deploy-pages.yml`) builds `dist/` on every push to `main`. A static copy also lives on the `gh-pages` branch.
+
+Playable URL (after Pages is enabled in the GitHub repo Settings):
 
 https://lamhonglun.github.io/christmas-party-emoji-game/
+
+To finish Pages: **Settings → Pages → Build and deployment → Source → GitHub Actions** (or Deploy from branch `gh-pages` / `/`). Then re-run the **Deploy GitHub Pages** workflow. Creating the Pages site via API is blocked for this integration token (`403 Resource not accessible by integration`).
 
 For opening from a folder with a double-click, use the inlined build `dist/christmas-party-emoji-game.html` (created by `npm run build`).
