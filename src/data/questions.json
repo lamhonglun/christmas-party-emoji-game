@@ -1,0 +1,802 @@
+[
+  {
+    "id": "q1",
+    "category": "四字成語",
+    "emoji": "🐉🖌️👀",
+    "meaning": "比喻寫文章或說話時，在關鍵處加上精闢的語句，使內容更加生動有力",
+    "firstCharHint": "畫 _ _ _",
+    "answer": "畫龍點睛"
+  },
+  {
+    "id": "q2",
+    "category": "四字成語",
+    "emoji": "🍲💥⛵⬇️",
+    "meaning": "比喻下定決心，不留退路，誓死拼搏到底",
+    "firstCharHint": "破 _ _ _",
+    "answer": "破釜沉舟"
+  },
+  {
+    "id": "q3",
+    "category": "四字成語",
+    "emoji": "🪵🛌😖💪",
+    "meaning": "形容人刻苦自勵，發奮圖強，以求日後報仇雪恥或達成目標",
+    "firstCharHint": "臥 _ _ _",
+    "answer": "臥薪嘗膽"
+  },
+  {
+    "id": "q4",
+    "category": "四字成語",
+    "emoji": "🪜📈",
+    "meaning": "按照一定的次序和步驟逐漸深入或提高",
+    "firstCharHint": "循 _ _ _",
+    "answer": "循序漸進"
+  },
+  {
+    "id": "q5",
+    "category": "四字成語",
+    "emoji": "🏡😌💭⚠️",
+    "meaning": "處在安定的環境中，仍要想到可能出現的危險與困難",
+    "firstCharHint": "居 _ _ _",
+    "answer": "居安思危"
+  },
+  {
+    "id": "q6",
+    "category": "四字成語",
+    "emoji": "☁️🔧🏠☔",
+    "meaning": "趁著還沒下雨先修補門窗，比喻事先做好準備，防患未然",
+    "firstCharHint": "未 _ _ _",
+    "answer": "未雨綢繆"
+  },
+  {
+    "id": "q7",
+    "category": "四字成語",
+    "emoji": "💧🥤💭⛲",
+    "meaning": "喝水時想到水的來源，比喻不忘本，懂得感恩",
+    "firstCharHint": "飲 _ _ _",
+    "answer": "飲水思源"
+  },
+  {
+    "id": "q8",
+    "category": "四字成語",
+    "emoji": "🧩🤝🧩",
+    "meaning": "兩件事物互相配合、互相輔助，缺一不可",
+    "firstCharHint": "相 _ _ _",
+    "answer": "相輔相成"
+  },
+  {
+    "id": "q9",
+    "category": "四字成語",
+    "emoji": "🌱💧✨",
+    "meaning": "人的思想或性格在不知不覺中受到感染和影響而產生變化",
+    "firstCharHint": "潛 _ _ _",
+    "answer": "潛移默化"
+  },
+  {
+    "id": "q10",
+    "category": "四字成語",
+    "emoji": "🔪🎋✅",
+    "meaning": "比喻只要抓住關鍵，問題就能順利解決",
+    "firstCharHint": "迎 _ _ _",
+    "answer": "迎刃而解"
+  },
+  {
+    "id": "q11",
+    "category": "四字成語",
+    "emoji": "1️⃣💡➡️3️⃣",
+    "meaning": "從一件事情類推，就能知道其他許多同類的事情",
+    "firstCharHint": "舉 _ _ _",
+    "answer": "舉一反三"
+  },
+  {
+    "id": "q12",
+    "category": "四字成語",
+    "emoji": "📖🔄💡",
+    "meaning": "溫習舊的知識，從而獲得新的理解與體會",
+    "firstCharHint": "溫 _ _ _",
+    "answer": "溫故知新"
+  },
+  {
+    "id": "q13",
+    "category": "四字成語",
+    "emoji": "🔍📊✅",
+    "meaning": "從實際情況出發，不誇大也不縮小，務實地探求真相",
+    "firstCharHint": "實 _ _ _",
+    "answer": "實事求是"
+  },
+  {
+    "id": "q14",
+    "category": "四字成語",
+    "emoji": "🗺️🛠️📍",
+    "meaning": "根據不同地區的具體情況，制定合適的措施或方法",
+    "firstCharHint": "因 _ _ _",
+    "answer": "因地制宜"
+  },
+  {
+    "id": "q15",
+    "category": "四字成語",
+    "emoji": "⏰🚀📈",
+    "meaning": "隨著時代的發展不斷進步，不落伍",
+    "firstCharHint": "與 _ _ _",
+    "answer": "與時並進"
+  },
+  {
+    "id": "q16",
+    "category": "四字成語",
+    "emoji": "💎✨🔝",
+    "meaning": "已經做得很好了，還要力求更加完美",
+    "firstCharHint": "精 _ _ _",
+    "answer": "精益求精"
+  },
+  {
+    "id": "q17",
+    "category": "四字成語",
+    "emoji": "🪡🩸🎯",
+    "meaning": "比喻說話或評論簡短犀利，直接切中問題的核心",
+    "firstCharHint": "一 _ _ _",
+    "answer": "一針見血"
+  },
+  {
+    "id": "q18",
+    "category": "四字成語",
+    "emoji": "🎯💥",
+    "meaning": "準確擊中事物的關鍵或最核心的弱點",
+    "firstCharHint": "切 _ _ _",
+    "answer": "切中要害"
+  },
+  {
+    "id": "q19",
+    "category": "四字成語",
+    "emoji": "🧱➡️💎",
+    "meaning": "謙稱自己先發表粗淺的意見，藉以引出別人更高明的見解",
+    "firstCharHint": "拋 _ _ _",
+    "answer": "拋磚引玉"
+  },
+  {
+    "id": "q20",
+    "category": "四字成語",
+    "emoji": "🧠👥💡",
+    "meaning": "集中眾人的智慧，廣泛吸收有益的意見",
+    "firstCharHint": "集 _ _ _",
+    "answer": "集思廣益"
+  },
+  {
+    "id": "q21",
+    "category": "四字成語",
+    "emoji": "🚣‍♂️🚣‍♀️🌊",
+    "meaning": "比喻在困難時期，大家團結一致，共同克服難關",
+    "firstCharHint": "同 _ _ _",
+    "answer": "同舟共濟"
+  },
+  {
+    "id": "q22",
+    "category": "四字成語",
+    "emoji": "🤝👥🏰",
+    "meaning": "只要大家萬眾一心，力量就會像堅固的城牆一樣無可摧毀",
+    "firstCharHint": "眾 _ _ _",
+    "answer": "眾志成城"
+  },
+  {
+    "id": "q23",
+    "category": "四字成語",
+    "emoji": "🤫🌾🚜",
+    "meaning": "在背後安靜地、踏實地辛勤付出，不求名利",
+    "firstCharHint": "默 _ _ _",
+    "answer": "默默耕耘"
+  },
+  {
+    "id": "q24",
+    "category": "四字成語",
+    "emoji": "📚✍️💪",
+    "meaning": "形容工作或學習勤奮努力，不知疲倦",
+    "firstCharHint": "孜 _ _ _",
+    "answer": "孜孜不倦"
+  },
+  {
+    "id": "q25",
+    "category": "四字成語",
+    "emoji": "⛏️🪨💪",
+    "meaning": "比喻做事情有恆心、有毅力，堅持到底絕不放棄",
+    "firstCharHint": "鍥 _ _ _",
+    "answer": "鍥而不捨"
+  },
+  {
+    "id": "q26",
+    "category": "四字成語",
+    "emoji": "⏳🔁🏃‍♂️",
+    "meaning": "長久地堅持下去，不半途而廢",
+    "firstCharHint": "持 _ _ _",
+    "answer": "持之以恆"
+  },
+  {
+    "id": "q27",
+    "category": "四字成語",
+    "emoji": "👣🌍💼",
+    "meaning": "比喻做事認真踏實，不浮誇、不好高騖遠",
+    "firstCharHint": "腳 _ _ _",
+    "answer": "腳踏實地"
+  },
+  {
+    "id": "q28",
+    "category": "四字成語",
+    "emoji": "📏📋✅",
+    "meaning": "嚴格遵守規矩和制度，不敢越軌",
+    "firstCharHint": "循 _ _ _",
+    "answer": "循規蹈矩"
+  },
+  {
+    "id": "q29",
+    "category": "四字成語",
+    "emoji": "🪨📜🔒",
+    "meaning": "固執地守著舊的規矩和習慣，不肯改變與創新",
+    "firstCharHint": "墨 _ _ _",
+    "answer": "墨守成規"
+  },
+  {
+    "id": "q30",
+    "category": "四字成語",
+    "emoji": "🧱🧍‍♂️🚫",
+    "meaning": "安於現狀，自滿保守，不求進步",
+    "firstCharHint": "固 _ _ _",
+    "answer": "固步自封"
+  },
+  {
+    "id": "q31",
+    "category": "四字成語",
+    "emoji": "🐸🕳️🌤️",
+    "meaning": "比喻眼光狹隘，見識短淺",
+    "firstCharHint": "坐 _ _ _",
+    "answer": "坐井觀天"
+  },
+  {
+    "id": "q32",
+    "category": "四字成語",
+    "emoji": "🦯🐘❓",
+    "meaning": "比喻看問題片面，只看到局部而誤以為是全貌",
+    "firstCharHint": "盲 _ _ _",
+    "answer": "盲人摸象"
+  },
+  {
+    "id": "q33",
+    "category": "四字成語",
+    "emoji": "🙉🔔🤫",
+    "meaning": "比喻自己欺騙自己，明明掩蓋不了卻自以為別人不知道",
+    "firstCharHint": "掩 _ _ _",
+    "answer": "掩耳盜鈴"
+  },
+  {
+    "id": "q34",
+    "category": "四字成語",
+    "emoji": "🗡️⚔️🛡️",
+    "meaning": "自己的言行前後抵觸，無法自圓其說",
+    "firstCharHint": "自 _ _ _",
+    "answer": "自相矛盾"
+  },
+  {
+    "id": "q35",
+    "category": "四字成語",
+    "emoji": "🐍🎨🦶",
+    "meaning": "比喻做了多餘的事，不但沒有好處，反而弄巧成拙",
+    "firstCharHint": "畫 _ _ _",
+    "answer": "畫蛇添足"
+  },
+  {
+    "id": "q36",
+    "category": "四字成語",
+    "emoji": "🌱⬆️🥀",
+    "meaning": "比喻違反事物發展規律，急於求成，結果反而壞事",
+    "firstCharHint": "揠 _ _ _",
+    "answer": "揠苗助長"
+  },
+  {
+    "id": "q37",
+    "category": "四字成語",
+    "emoji": "🌳🧍‍♂️🐇",
+    "meaning": "比喻死守狹隘經驗，心存僥倖，妄想不勞而獲",
+    "firstCharHint": "守 _ _ _",
+    "answer": "守株待兔"
+  },
+  {
+    "id": "q38",
+    "category": "四字成語",
+    "emoji": "⛵🔪🗡️",
+    "meaning": "比喻拘泥於舊方法，不懂得隨著情勢變化而靈活變通",
+    "firstCharHint": "刻 _ _ _",
+    "answer": "刻舟求劍"
+  },
+  {
+    "id": "q39",
+    "category": "四字成語",
+    "emoji": "🎁💎↩️",
+    "meaning": "比喻沒有眼光，只看重外表而捨棄了真正有價值的東西",
+    "firstCharHint": "買 _ _ _",
+    "answer": "買櫝還珠"
+  },
+  {
+    "id": "q40",
+    "category": "四字成語",
+    "emoji": "🎺🤡👥",
+    "meaning": "比喻沒有真才實學的人混在行家裡面充數，或以次充好",
+    "firstCharHint": "濫 _ _ _",
+    "answer": "濫竽充數"
+  },
+  {
+    "id": "q41",
+    "category": "四字成語",
+    "emoji": "👀🍑🤤",
+    "meaning": "比喻願望無法實現，只能用空想來自我安慰",
+    "firstCharHint": "望 _ _ _",
+    "answer": "望梅止渴"
+  },
+  {
+    "id": "q42",
+    "category": "四字成語",
+    "emoji": "❤️🐉😱",
+    "meaning": "比喻口頭上說喜愛某事物，實際上並非真正喜歡，甚至害怕它",
+    "firstCharHint": "葉 _ _ _",
+    "answer": "葉公好龍"
+  },
+  {
+    "id": "q43",
+    "category": "四字成語",
+    "emoji": "👴🐎🤷‍♂️",
+    "meaning": "比喻一時的損失或壞事，未必不是好事，禍福可以互相轉化",
+    "firstCharHint": "塞 _ _ _",
+    "answer": "塞翁失馬"
+  },
+  {
+    "id": "q44",
+    "category": "四字成語",
+    "emoji": "👴⛏️⛰️",
+    "meaning": "比喻只要有堅定毅力、堅持不懈，再大的困難也能克服",
+    "firstCharHint": "愚 _ _ _",
+    "answer": "愚公移山"
+  },
+  {
+    "id": "q45",
+    "category": "四字成語",
+    "emoji": "🐦🪨🌊",
+    "meaning": "比喻意志極為堅定，不畏艱難，誓要完成看似不可能的任務",
+    "firstCharHint": "精 _ _ _",
+    "answer": "精衛填海"
+  },
+  {
+    "id": "q46",
+    "category": "四字成語",
+    "emoji": "🪓🤡🏛️",
+    "meaning": "比喻在行家面前賣弄自己微不足道的本領，不自量力",
+    "firstCharHint": "班 _ _ _",
+    "answer": "班門弄斧"
+  },
+  {
+    "id": "q47",
+    "category": "四字成語",
+    "emoji": "🚶‍♂️😵‍💫🐾",
+    "meaning": "比喻盲目模仿別人，結果沒學到別人的長處，連自己原有的本領也丟了",
+    "firstCharHint": "邯 _ _ _",
+    "answer": "邯鄲學步"
+  },
+  {
+    "id": "q48",
+    "category": "四字成語",
+    "emoji": "😣🪞😂",
+    "meaning": "比喻不顧自身條件，盲目模仿別人，結果弄巧成拙、引人發笑",
+    "firstCharHint": "東 _ _ _",
+    "answer": "東施效顰"
+  },
+  {
+    "id": "q49",
+    "category": "四字成語",
+    "emoji": "🔪🐔🥚",
+    "meaning": "比喻只顧眼前的小利，而損害了長遠的利益",
+    "firstCharHint": "殺 _ _ _",
+    "answer": "殺雞取卵"
+  },
+  {
+    "id": "q50",
+    "category": "四字成語",
+    "emoji": "☠️🥤😰",
+    "meaning": "比喻只顧解決眼前的急難，卻採用了後患無窮的有害方法",
+    "firstCharHint": "飲 _ _ _",
+    "answer": "飲鴆止渴"
+  },
+  {
+    "id": "q51",
+    "category": "四字詞",
+    "emoji": "🔗💞",
+    "meaning": "形容彼此關係非常密切，互相影響",
+    "firstCharHint": "息 _ _ _",
+    "answer": "息息相關"
+  },
+  {
+    "id": "q52",
+    "category": "四字詞",
+    "emoji": "🤝🔒",
+    "meaning": "形容關係極為緊密，無法分割",
+    "firstCharHint": "密 _ _ _",
+    "answer": "密不可分"
+  },
+  {
+    "id": "q53",
+    "category": "四字詞",
+    "emoji": "🧩❗",
+    "meaning": "表示非常重要，一點也不能缺少",
+    "firstCharHint": "不 _ _ _",
+    "answer": "不可或缺"
+  },
+  {
+    "id": "q54",
+    "category": "四字詞",
+    "emoji": "⚖️🦶⭐",
+    "meaning": "形容地位或作用極為重要，一舉一動都能影響全局",
+    "firstCharHint": "舉 _ _ _",
+    "answer": "舉足輕重"
+  },
+  {
+    "id": "q55",
+    "category": "四字詞",
+    "emoji": "👀💡✅",
+    "meaning": "事情或道理非常明顯，一眼就能看出",
+    "firstCharHint": "顯 _ _ _",
+    "answer": "顯而易見"
+  },
+  {
+    "id": "q56",
+    "category": "四字詞",
+    "emoji": "🤐💡👌",
+    "meaning": "不用說出來大家也能明白，道理顯而易見",
+    "firstCharHint": "不 _ _ _",
+    "answer": "不言而喻"
+  },
+  {
+    "id": "q57",
+    "category": "四字詞",
+    "emoji": "💯✅",
+    "meaning": "事實明顯或理由充分，完全不需要懷疑",
+    "firstCharHint": "毋 _ _ _",
+    "answer": "毋庸置疑"
+  },
+  {
+    "id": "q58",
+    "category": "四字詞",
+    "emoji": "🌍📢👥",
+    "meaning": "大家都知道的事情",
+    "firstCharHint": "眾 _ _ _",
+    "answer": "眾所周知"
+  },
+  {
+    "id": "q59",
+    "category": "四字詞",
+    "emoji": "👀🥱🔄",
+    "meaning": "某種現象看慣了，覺得很平常，不足為奇",
+    "firstCharHint": "司 _ _ _",
+    "answer": "司空見慣"
+  },
+  {
+    "id": "q60",
+    "category": "四字詞",
+    "emoji": "🔁👀😐",
+    "meaning": "經常看見，已經不是什麼新鮮事",
+    "firstCharHint": "屢 _ _ _",
+    "answer": "屢見不鮮"
+  },
+  {
+    "id": "q61",
+    "category": "四字詞",
+    "emoji": "🌊📈♾️",
+    "meaning": "接連不斷地出現，沒有窮盡",
+    "firstCharHint": "層 _ _ _",
+    "answer": "層出不窮"
+  },
+  {
+    "id": "q62",
+    "category": "四字詞",
+    "emoji": "☀️🌙✨",
+    "meaning": "每天每月都在更新變化，形容發展進步極快",
+    "firstCharHint": "日 _ _ _",
+    "answer": "日新月異"
+  },
+  {
+    "id": "q63",
+    "category": "四字詞",
+    "emoji": "🚀📈⚡",
+    "meaning": "形容事業、技術或成績等進步得非常迅速",
+    "firstCharHint": "突 _ _ _",
+    "answer": "突飛猛進"
+  },
+  {
+    "id": "q64",
+    "category": "四字詞",
+    "emoji": "☀️📈🔥",
+    "meaning": "形容事業、生活或形勢一天比一天興旺發達",
+    "firstCharHint": "蒸 _ _ _",
+    "answer": "蒸蒸日上"
+  },
+  {
+    "id": "q65",
+    "category": "四字詞",
+    "emoji": "🌿🌸🌞",
+    "meaning": "形容草木茂盛，也比喻事業蓬勃發展、充滿生機",
+    "firstCharHint": "欣 _ _ _",
+    "answer": "欣欣向榮"
+  },
+  {
+    "id": "q66",
+    "category": "四字詞",
+    "emoji": "🌱🚀💪",
+    "meaning": "形容事物發展勢頭強勁、充滿活力",
+    "firstCharHint": "蓬 _ _ _",
+    "answer": "蓬勃發展"
+  },
+  {
+    "id": "q67",
+    "category": "四字詞",
+    "emoji": "🔋♾️🚀",
+    "meaning": "蘊藏著極大的發展空間和可能性",
+    "firstCharHint": "潛 _ _ _",
+    "answer": "潛力無限"
+  },
+  {
+    "id": "q68",
+    "category": "四字詞",
+    "emoji": "🌅🛣️✨",
+    "meaning": "未來的發展方向寬廣，充滿希望",
+    "firstCharHint": "前 _ _ _",
+    "answer": "前景廣闊"
+  },
+  {
+    "id": "q69",
+    "category": "四字詞",
+    "emoji": "🎒⚖️🛤️",
+    "meaning": "責任重大，要走的路還很長，需要長期奮鬥",
+    "firstCharHint": "任 _ _ _",
+    "answer": "任重道遠"
+  },
+  {
+    "id": "q70",
+    "category": "四字詞",
+    "emoji": "👁️⚡⏰",
+    "meaning": "形容事情非常緊急，就在眼前",
+    "firstCharHint": "迫 _ _ _",
+    "answer": "迫在眉睫"
+  },
+  {
+    "id": "q71",
+    "category": "四字詞",
+    "emoji": "⏱️🚨🏃‍♂️",
+    "meaning": "形勢緊迫，一刻也不能拖延",
+    "firstCharHint": "刻 _ _ _",
+    "answer": "刻不容緩"
+  },
+  {
+    "id": "q72",
+    "category": "四字詞",
+    "emoji": "🔥🤨🚨",
+    "meaning": "像火燒到眉毛一樣緊急，形容非常迫切的危機",
+    "firstCharHint": "燃 _ _ _",
+    "answer": "燃眉之急"
+  },
+  {
+    "id": "q73",
+    "category": "四字詞",
+    "emoji": "1️⃣📌🚨",
+    "meaning": "當前最應該優先處理的緊要事務",
+    "firstCharHint": "當 _ _ _",
+    "answer": "當務之急"
+  },
+  {
+    "id": "q74",
+    "category": "四字詞",
+    "emoji": "🩹⏳🛠️",
+    "meaning": "為了應付一時情況而採取的暫時性辦法",
+    "firstCharHint": "權 _ _ _",
+    "answer": "權宜之計"
+  },
+  {
+    "id": "q75",
+    "category": "四字詞",
+    "emoji": "🔭🗺️📅",
+    "meaning": "考慮到未來長期利益的計劃或策略",
+    "firstCharHint": "長 _ _ _",
+    "answer": "長遠之計"
+  },
+  {
+    "id": "q76",
+    "category": "四字詞",
+    "emoji": "🩹➕🌳",
+    "meaning": "既解決表面的症狀，也從根本上消除問題的根源",
+    "firstCharHint": "治 _ _ _",
+    "answer": "治標治本"
+  },
+  {
+    "id": "q77",
+    "category": "四字詞",
+    "emoji": "✌️🖌️🖌️",
+    "meaning": "比喻同時採取兩種方法或從兩方面一起進行",
+    "firstCharHint": "雙 _ _ _",
+    "answer": "雙管齊下"
+  },
+  {
+    "id": "q78",
+    "category": "四字詞",
+    "emoji": "🤝✨🌟",
+    "meaning": "兩者互相配合，使雙方的長處和優點更加突出",
+    "firstCharHint": "相 _ _ _",
+    "answer": "相得益彰"
+  },
+  {
+    "id": "q79",
+    "category": "四字詞",
+    "emoji": "🤝💰🔄",
+    "meaning": "雙方互相給予好處，共同受益",
+    "firstCharHint": "互 _ _ _",
+    "answer": "互惠互利"
+  },
+  {
+    "id": "q80",
+    "category": "四字詞",
+    "emoji": "🎨⚽🎵",
+    "meaning": "每個人或事物都有自己獨特的優點和專長",
+    "firstCharHint": "各 _ _ _",
+    "answer": "各有所長"
+  },
+  {
+    "id": "q81",
+    "category": "四字詞",
+    "emoji": "🗣️💬👥",
+    "meaning": "各自充分發表自己的意見和看法",
+    "firstCharHint": "各 _ _ _",
+    "answer": "各抒己見"
+  },
+  {
+    "id": "q82",
+    "category": "四字詞",
+    "emoji": "🗣️🗣️🎯",
+    "meaning": "大家說的話完全一致，意見高度統一",
+    "firstCharHint": "異 _ _ _",
+    "answer": "異口同聲"
+  },
+  {
+    "id": "q83",
+    "category": "四字詞",
+    "emoji": "🗣️❓💬🤷",
+    "meaning": "大家看法不一，各種說法紛亂雜陳",
+    "firstCharHint": "眾 _ _ _",
+    "answer": "眾說紛紜"
+  },
+  {
+    "id": "q84",
+    "category": "四字詞",
+    "emoji": "🤷‍♂️↔️🤷‍♀️",
+    "meaning": "意見分歧很大，無法得出一致的結論",
+    "firstCharHint": "莫 _ _ _",
+    "answer": "莫衷一是"
+  },
+  {
+    "id": "q85",
+    "category": "四字詞",
+    "emoji": "🎯🏹🏹",
+    "meaning": "成為眾人一致攻擊、批評或指責的目標",
+    "firstCharHint": "眾 _ _ _",
+    "answer": "眾矢之的"
+  },
+  {
+    "id": "q86",
+    "category": "四字詞",
+    "emoji": "👉👉😠",
+    "meaning": "遭到廣大民眾的一致譴責與唾棄",
+    "firstCharHint": "千 _ _ _",
+    "answer": "千夫所指"
+  },
+  {
+    "id": "q87",
+    "category": "四字詞",
+    "emoji": "📖❤️🔥",
+    "meaning": "比喻優秀的詩文或作品廣受大眾喜愛與傳頌",
+    "firstCharHint": "膾 _ _ _",
+    "answer": "膾炙人口"
+  },
+  {
+    "id": "q88",
+    "category": "四字詞",
+    "emoji": "🏠🏘️📢",
+    "meaning": "家家戶戶都知道，形容名聲極大、廣為人知",
+    "firstCharHint": "家 _ _ _",
+    "answer": "家喻戶曉"
+  },
+  {
+    "id": "q89",
+    "category": "四字詞",
+    "emoji": "❤️👥🧠",
+    "meaning": "思想、形象或政策深深印在民眾心中，廣受認同",
+    "firstCharHint": "深 _ _ _",
+    "answer": "深入民心"
+  },
+  {
+    "id": "q90",
+    "category": "四字詞",
+    "emoji": "🌟⬆️👥",
+    "meaning": "比喻才華或表現非常突出，在眾人中顯露出來",
+    "firstCharHint": "脫 _ _ _",
+    "answer": "脫穎而出"
+  },
+  {
+    "id": "q91",
+    "category": "四字詞",
+    "emoji": "🚩🦄✨",
+    "meaning": "比喻自成一家，擁有獨特的風格和見解",
+    "firstCharHint": "獨 _ _ _",
+    "answer": "獨樹一幟"
+  },
+  {
+    "id": "q92",
+    "category": "四字詞",
+    "emoji": "💡🎨✨",
+    "meaning": "構思與眾不同，富有創意和巧思",
+    "firstCharHint": "別 _ _ _",
+    "answer": "別出心裁"
+  },
+  {
+    "id": "q93",
+    "category": "四字詞",
+    "emoji": "🛠️🎨💎",
+    "meaning": "形容藝術創作或設計構思精巧，獨具創意",
+    "firstCharHint": "匠 _ _ _",
+    "answer": "匠心獨運"
+  },
+  {
+    "id": "q94",
+    "category": "四字詞",
+    "emoji": "🎻💓😲",
+    "meaning": "形容詩文、表演或情節非常精彩動人，牽動人心",
+    "firstCharHint": "扣 _ _ _",
+    "answer": "扣人心弦"
+  },
+  {
+    "id": "q95",
+    "category": "四字詞",
+    "emoji": "😭❤️🥺",
+    "meaning": "形容使人內心深受感動，觸動心靈深處",
+    "firstCharHint": "感 _ _ _",
+    "answer": "感人肺腑"
+  },
+  {
+    "id": "q96",
+    "category": "四字詞",
+    "emoji": "🗣️☕📖",
+    "meaning": "形容說話或敘述從容不迫、生動有致，引人入勝",
+    "firstCharHint": "娓 _ _ _",
+    "answer": "娓娓道來"
+  },
+  {
+    "id": "q97",
+    "category": "四字詞",
+    "emoji": "🎤😎🗣️",
+    "meaning": "形容說話理直氣壯、從容自信、條理清晰",
+    "firstCharHint": "侃 _ _ _",
+    "answer": "侃侃而談"
+  },
+  {
+    "id": "q98",
+    "category": "四字詞",
+    "emoji": "📋1️⃣2️⃣3️⃣",
+    "meaning": "內容層次清楚、邏輯嚴密，非常有條理",
+    "firstCharHint": "條 _ _ _",
+    "answer": "條理分明"
+  },
+  {
+    "id": "q99",
+    "category": "四字詞",
+    "emoji": "✂️📝🎯",
+    "meaning": "簡潔明瞭，直接抓住重點，不拖泥帶水",
+    "firstCharHint": "簡 _ _ _",
+    "answer": "簡明扼要"
+  },
+  {
+    "id": "q100",
+    "category": "四字詞",
+    "emoji": "🧑‍🏫🌱💡",
+    "meaning": "善於有步驟、有耐心地引導和教導別人",
+    "firstCharHint": "循 _ _ _",
+    "answer": "循循善誘"
+  }
+]
